@@ -52,10 +52,10 @@ Project Workflow
 
 Project Files
 
-- "SQL_Analysis.sql" – SQL queries used for analysis
-- "SQL_Screenshots/" – MySQL query execution screenshots
-- "Excel_Dashboard/" – Excel dashboard
-- "Dataset/" – Dataset and data dictionary
+- Card_Abandonment_Analysis.sql – MySQL queries used for analysis
+- SQL Screenshots – Screenshots of SQL query outputs
+- Card_Abandonment_Analysis.xlsx – Excel dashboard
+- card_abandonment_analysis_simulated_dataset_1500(1).csv – Simulated dataset (1,500 rows)
 
 Important Note
 
