@@ -62,4 +62,5 @@ Important Note
 This project uses a simulated dataset created for learning and portfolio development. The findings represent patterns within the simulated data and should not be interpreted as actual customer behaviour or proof of causation.
 
 Author
+
 Abhishek Yadav
