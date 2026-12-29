@@ -58,6 +58,14 @@ Project Files
 - Card_abandonment_analysis_simulated_dataset_1500(1).csv – Simulated dataset (1,500 rows)
 - Card_Abandonment_Analysis.pbix – Interactive Power BI dashboard
 
+## Power BI Dashboard Preview
+
+### Page 1 – Overview Dashboard
+![Overview Dashboard](Page1_Overview.png)
+
+### Page 2 – Detailed Analysis
+![Detailed Analysis](Page2_Detailed_Analysis.png)
+
 Important Note
 
 This project uses a simulated dataset created for learning and portfolio development. The findings represent patterns within the simulated data and should not be interpreted as actual customer behaviour or proof of causation.
