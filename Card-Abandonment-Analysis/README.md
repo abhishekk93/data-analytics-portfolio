@@ -55,7 +55,8 @@ Project Files
 - Card_Abandonment_Analysis.sql – MySQL queries used for analysis
 - SQL Screenshots – Screenshots of SQL query outputs
 - Card_Abandonment_Analysis.xlsx – Excel dashboard
-- card_abandonment_analysis_simulated_dataset_1500(1).csv – Simulated dataset (1,500 rows)
+- Card_abandonment_analysis_simulated_dataset_1500(1).csv – Simulated dataset (1,500 rows)
+- Card_Abandonment_Analysis.pbix – Interactive Power BI dashboard
 
 Important Note
 
